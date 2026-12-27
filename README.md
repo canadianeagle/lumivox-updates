@@ -10,7 +10,7 @@ Shape a lead vocal on one screen. Six modules cover tone, sibilance, compression
 
 [Listen to LUMIVOX on Truevined](https://www.truevined.com/plugins/lumivox#plugin-demos) · [Free WAV and SFZ packs](https://www.truevined.com/plugins/lumivox#plugin-packs)
 
-[Download the Windows x64 setup · 0.3.5](https://github.com/canadianeagle/lumivox-updates/releases/download/installer-v0.3.5/LUMIVOX-0.3.5-Windows-Setup.exe) for free. [Get a license on Truevined](https://www.truevined.com/plugins/lumivox) to unlock processing. The setup is unsigned and Windows may display an unknown publisher warning.
+[Download the Windows x64 setup · 0.3.5](https://github.com/canadianeagle/lumivox-updates/releases/download/installer-v0.3.5/LUMIVOX-0.3.5-Windows-Setup.exe) for free. An activation code unlocks processing. Check [license availability on Truevined](https://www.truevined.com/plugins/lumivox) before installing. The setup is unsigned and Windows may display an unknown publisher warning.
 
 **Setup SHA-256** `87cc562c8ce6729f20011a696100d90fc749fd631675692b5ab2b25ba44e1bd8`
 
